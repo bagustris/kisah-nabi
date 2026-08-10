@@ -6,6 +6,8 @@ order: 15
 ---
 # Nabi Harun
 
+Harun bin Imran bin Qahits bin Lawi bin Yakub alaihissalam, saudara kandung Nabi Musa dari suku Lawi, Bani Israil. Nabi Ilyas diriwayatkan sebagai keturunannya beberapa generasi kemudian.
+
 Nabi Harun Alaihissalam, sang juru bicara dan saudara kandung Nabi Musa, lahir sebelum Firaun mengeluarkan perintah untuk membunuh semua bayi laki-laki dari kaum Bani Israil. Berbeda dengan Nabi Musa yang lahir tepat saat perintah itu dikeluarkan, Nabi Harun tidak perlu menghadapi ancaman tersebut. Meskipun begitu, kehidupan mereka terpisah saat kecil, dengan Nabi Musa yang dihanyutkan di Sungai Nil hingga ditemukan oleh istri Firaun.
 
 Ketika dewasa, Nabi Musa diangkat menjadi nabi oleh Allah dan meminta Nabi Harun untuk menjadi pendampingnya dalam berdakwah. Nabi Musa merasa memiliki kekurangan dalam berbicara karena lidahnya pernah terbakar ketika kecil, sehingga ia memohon kepada Allah agar Nabi Harun menjadi juru bicaranya. Nabi Harun pun diangkat sebagai nabi untuk membantu Nabi Musa menyampaikan ajaran Allah.
@@ -21,6 +23,3 @@ Samiri menciptakan patung sapi yang dapat mengeluarkan suara jika tertiup angin,
 Ketika Nabi Musa kembali dari puncak Bukit Sinai dan melihat kaumnya menyembah berhala, ia sangat marah dan kecewa. Nabi Musa dan Nabi Harun kemudian menghancurkan patung-patung berhala tersebut. Setelah itu, mereka terus berdakwah untuk mengembalikan kaum Bani Israil ke jalan yang benar.
 
 Nabi Harun tetap mendampingi Nabi Musa hingga akhir hayatnya. Beliau meninggal dunia di sebuah bukit, tepat 40 tahun setelah kaum Bani Israil keluar dari Mesir. Perjuangan Nabi Harun sebagai seorang nabi yang setia menemani saudaranya menjadi salah satu teladan besar bagi umat manusia.
-
-## Nasab (Silsilah)
-Harun bin Imran bin Qahits bin Lawi bin Yakub alaihissalam, saudara kandung Nabi Musa dari suku Lawi, Bani Israil. Nabi Ilyas diriwayatkan sebagai keturunannya beberapa generasi kemudian.

@@ -7,6 +7,8 @@ order: 10
 <div markdown="1">
 # Nabi Yakub  
 
+Yakub (Israil) bin Ishaq bin Ibrahim alaihissalam. Beliau memiliki dua belas putra yang menjadi cikal bakal dua belas suku Bani Israil, di antaranya Yusuf (dari Rahil), Lawi (moyang Musa dan Harun), dan Yahudza (moyang Daud dan Sulaiman).
+
 Mari kita simak kisah Nabi Yakub a.s., seorang nabi yang diberkahi Allah dengan kebijaksanaan dan kesabaran. Nabi Yakub memiliki hubungan yang sangat dekat dengan ayahnya, Nabi Ishak, karena sifatnya yang taat dan penuh perhatian. Namun, hubungan ini sempat menimbulkan rasa iri dari saudara-saudaranya.
 
 Ketika dewasa, konflik antar saudara semakin memanas. Suatu hari, Nabi Yakub diminta untuk mengantarkan makanan kepada ayahnya. Melihat perbuatan baik ini, Nabi Ishak mendoakan agar Nabi Yakub dan keturunannya menjadi pemimpin yang diberkahi. Hal ini memicu kemarahan kakaknya, yang merasa doa itu seharusnya untuknya.
@@ -22,8 +24,5 @@ Nabi Yakub menikah dengan Rahil dan Laya, putri pamannya, serta kemudian menikah
 Allah benar-benar memenuhi doa Nabi Yakub. Dari keturunannya lahir banyak nabi besar seperti Nabi Yusuf, Nabi Musa, Nabi Daud, Nabi Sulaiman, Nabi Zakaria, Nabi Yahya, Nabi Isa, dan Nabi Yunus. Nabi Yakub adalah sosok yang bijaksana dan adil, sehingga menjadi teladan bagi banyak orang.
 
 Di akhir hayatnya, Nabi Yakub tinggal bersama Nabi Yusuf di Mesir. Kisah beliau menjadi inspirasi besar bagi umat manusia tentang kesabaran, kebijaksanaan, dan kasih sayang kepada keluarga.
-
-## Nasab (Silsilah)
-Yakub (Israil) bin Ishaq bin Ibrahim alaihissalam. Beliau memiliki dua belas putra yang menjadi cikal bakal dua belas suku Bani Israil, di antaranya Yusuf (dari Rahil), Lawi (moyang Musa dan Harun), dan Yahudza (moyang Daud dan Sulaiman).
 
 </div>

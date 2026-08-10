@@ -6,6 +6,8 @@ order: 17
 ---
 # Nabi Daud 
 
+Daud bin Isya (Yisai) bin 'Uwaid bin Bau'az, dari suku Yahudza bin Yakub bin Ishaq bin Ibrahim alaihissalam.
+
 Nabi Daud Alaihissalam adalah seorang raja yang pemberani. Setelah wafatnya Nabi Musa dan Nabi Harun, kaum Bani Israil kehilangan sosok pemimpin yang kuat. Pada masa itu, mereka hidup di bawah ancaman Raja Jalut yang kejam. Kaum Bani Israil menyadari perlunya seorang pemimpin untuk melawan Raja Jalut dan meminta Nabi Syamwil, utusan Allah, untuk menunjuk raja bagi mereka. Atas perintah Allah, Nabi Syamwil menunjuk Raja Thalut sebagai pemimpin.
 
 Setelah dinobatkan, Raja Thalut melatih pasukannya dengan keras untuk mempersiapkan pertempuran melawan Raja Jalut. Nabi Daud yang saat itu masih muda meminta izin kepada ayahnya untuk ikut berperang. Meskipun bertubuh kecil dan hanya membawa katapel sebagai senjatanya, Nabi Daud memiliki keberanian luar biasa.
@@ -19,6 +21,3 @@ Allah memberikan banyak mukjizat kepada Nabi Daud, termasuk kemampuan melembutka
 Sebagai bentuk rasa syukur, Nabi Daud mengajak putranya, Sulaiman, untuk membangun sebuah masjid yang dikenal sebagai Baitul Maqdis. Hingga akhir hayatnya, Nabi Daud menjalani hidup penuh ketaatan kepada Allah, termasuk dengan melaksanakan puasa Nabi Daud, yaitu sehari berpuasa dan sehari berbuka.
 
 Kisah Nabi Daud mengajarkan keberanian, keadilan, serta rasa syukur yang mendalam kepada Allah Subhanahu wa Ta'ala.
-
-## Nasab (Silsilah)
-Daud bin Isya (Yisai) bin 'Uwaid bin Bau'az, dari suku Yahudza bin Yakub bin Ishaq bin Ibrahim alaihissalam.

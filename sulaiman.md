@@ -6,6 +6,8 @@ order: 18
 ---
 # Nabi Sulaiman  
 
+Sulaiman bin Daud alaihissalam, meneruskan kenabian dan kerajaan ayahnya di Bani Israil.
+
 Nabi Sulaiman, putra dari Nabi Daud, adalah seorang raja yang sangat cerdas dan bijaksana. Sejak kecil, ia menunjukkan tanda-tanda keistimewaan. Meskipun ayahnya seorang raja yang besar, Nabi Sulaiman tetap rendah hati, rajin beribadah, dan tidak pernah sombong. Semua orang percaya bahwa Nabi Sulaiman akan melanjutkan pemerintahan ayahnya.
 
 Suatu hari, Nabi Daud mengajak Nabi Sulaiman untuk menghadiri persidangan. Di sana, ada dua orang yang berselisih. Seorang pemilik kebun mengeluhkan bahwa domba-domba milik seseorang telah merusak tanaman di kebunnya, dan ia meminta ganti rugi. Nabi Daud kemudian memutuskan bahwa pemilik domba harus menyerahkan ternaknya sebagai ganti rugi. Keputusan itu disambut dengan suka cita oleh pemilik kebun, namun terasa berat bagi pemilik domba. Nabi Sulaiman yang hadir di situ memberikan saran, agar pemilik domba menyerahkan dombanya sementara kepada pemilik kebun, dan hasilnya digunakan untuk memperbaiki kebun yang rusak hingga kembali seperti semula. Setelah itu, harta-harta yang terlibat harus dikembalikan kepada pemiliknya masing-masing. Keputusan bijaksana ini semakin menunjukkan sifat kepemimpinan Nabi Sulaiman.
@@ -19,6 +21,3 @@ Ratu Bilkis menerima surat itu, namun ia tidak begitu saja menuruti ajakan terse
 Ratu Bilkis terkejut dengan kekuatan Nabi Sulaiman dan tidak bisa berkata-kata setelah melihat semua keajaiban istana dan pasukan yang begitu besar. Nabi Sulaiman kemudian menanyakan apa yang paling disukai oleh Ratu Bilkis. Dengan bantuan jin, Ratu Bilkis yang berada di kerajaan Saba bisa berpindah ke istana Nabi Sulaiman dalam waktu sekejap. Melihat segala keajaiban yang ditunjukkan Nabi Sulaiman, Ratu Bilkis akhirnya menyadari kebesaran Allah dan memutuskan untuk beriman. Seluruh rakyat kerajaan Saba pun mengikuti jejaknya dan beriman kepada Allah.
 
 Selama masa pemerintahannya, Nabi Sulaiman juga melanjutkan perjuangan ayahnya, Nabi Daud, untuk membangun Masjid Al-Aqsa. Nabi Sulaiman berdoa kepada Allah agar diberikan kebijaksanaan, kekuatan, dan kerajaan yang tidak ada tandingannya. Sebelum masjid selesai dibangun, Nabi Sulaiman wafat dan kembali kepada Allah.
-
-## Nasab (Silsilah)
-Sulaiman bin Daud alaihissalam, meneruskan kenabian dan kerajaan ayahnya di Bani Israil.

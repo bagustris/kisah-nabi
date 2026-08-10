@@ -6,6 +6,8 @@ order: 12
 ---
 # Nabi Ayyub 
 
+Ayyub bin Amush bin Razih bin Al-'Aish bin Ishaq bin Ibrahim alaihissalam. Beliau adalah keturunan Ishaq melalui saudara Nabi Yakub, yaitu Al-'Aish (Esau), sehingga masih satu nasab dengan Bani Israil meski dari cabang yang berbeda. Menurut salah satu riwayat, Nabi Zulkifli adalah putra beliau.
+
 Nabi Ayub adalah seorang manusia yang diberkahi rahmat luar biasa dari Allah. Ia adalah keturunan Nabi Ibrahim dan tinggal di wilayah Arab dengan kehidupan yang sangat berkecukupan. Sejak kecil, Nabi Ayub sudah terbiasa bekerja keras, dan saat dewasa, ia menjadi seorang pengusaha sukses dengan ribuan ternak, tanah yang luas, serta banyak bangunan. Kehidupannya penuh berkah, dan ia dikenal sebagai sosok yang rupawan, bijaksana, dan sabar. 
 
 Nabi Ayub menikah dengan Siti Rahmah, wanita cantik dan saleh, dan mereka dikaruniai 12 anak yang juga saleh. Meski hidup dalam kemewahan, Nabi Ayub tetap sederhana dan dermawan. Ia selalu membantu orang yang membutuhkan, hingga banyak orang memujanya. Karena kesalehan dan ketaatannya, Allah mengangkat Nabi Ayub menjadi nabi untuk menyebarkan ajaran tauhid.
@@ -21,6 +23,3 @@ Akhirnya, Allah mengabulkan doa Nabi Ayub. Ia diperintahkan untuk menghentakkan 
 Nabi Ayub juga ingat sumpahnya untuk menghukum istrinya karena tergoda oleh bujukan Iblis. Namun, Allah memerintahkannya untuk memukul istrinya dengan seikat rumput kecil agar sumpahnya tetap terlaksana tanpa menyakitinya. Setelah cobaan itu, Allah mengembalikan semua nikmat kepada Nabi Ayub. Ia diberi rezeki berlimpah dan keturunan yang banyak.
 
 Kesabaran dan keteguhan Nabi Ayub adalah pelajaran berharga bagi umat manusia. Cobaan yang ia hadapi menunjukkan bahwa keimanan dan ketakwaan dapat mengalahkan segala ujian.
-
-## Nasab (Silsilah)
-Ayyub bin Amush bin Razih bin Al-'Aish bin Ishaq bin Ibrahim alaihissalam. Beliau adalah keturunan Ishaq melalui saudara Nabi Yakub, yaitu Al-'Aish (Esau), sehingga masih satu nasab dengan Bani Israil meski dari cabang yang berbeda. Menurut salah satu riwayat, Nabi Zulkifli adalah putra beliau.

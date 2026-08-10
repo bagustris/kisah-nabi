@@ -8,6 +8,8 @@ order: 1
 <div markdown="1">
 # Nabi Adam  
 
+Nabi Adam diciptakan langsung oleh Allah tanpa melalui proses kelahiran, sehingga tidak memiliki nasab dari manusia lain. Beliau adalah bapak seluruh umat manusia; garis keturunannya diteruskan oleh Nabi Idris beberapa generasi kemudian (melalui Syits bin Adam).
+
 Nabi Adam alaihissalam adalah manusia pertama di bumi. Malaikat dan iblis adalah dua makhluk ciptaan Allah Subhanahu Wa Ta'ala. Malaikat diciptakan dari cahaya, mereka memiliki sifat taat, sedangkan iblis diciptakan dari api, mereka memiliki sifat pembangkang. Jauh sebelum manusia diciptakan, iblis telah menempati bumi ini. Mereka membuat keonaran, saling menyakiti, dan berselisih.
 
 Allah pun mengutus para malaikat-Nya untuk menghentikan kekacauan itu. Pasukan malaikat bertarung dengan para iblis. Akibatnya, bumi pun mengalami kerusakan. Maka, ketika Allah berfirman ingin menciptakan khalifah, pemimpin di bumi, para malaikat pun bertanya, "Untuk apa menciptakan makhluk yang akan merusak bumi?" Namun, Allah lebih tahu dan Maha Tahu atas segalanya.
@@ -85,6 +87,4 @@ Dalam surat Al-Baqarah (2:31) disebutkan:
 
 "Dan Dia mengajarkan kepada Adam nama-nama (benda) semuanya, kemudian mengemukakannya kepada para malaikat, seraya berfirman, 'Sebutkanlah kepada-Ku nama-nama (benda) ini jika kamu memang benar!'" (QS. Al-Baqarah: 31)
 
-## Nasab (Silsilah)
-Nabi Adam diciptakan langsung oleh Allah tanpa melalui proses kelahiran, sehingga tidak memiliki nasab dari manusia lain. Beliau adalah bapak seluruh umat manusia; garis keturunannya diteruskan oleh Nabi Idris beberapa generasi kemudian (melalui Syits bin Adam).
 </div>

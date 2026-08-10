@@ -7,6 +7,8 @@ order: 2
 <div markdown="1">
 # Nabi Idris
 
+Idris bin Yarid bin Mahlail bin Qainan bin Anusy bin Syits bin Adam alaihissalam, keturunan generasi keenam dari Nabi Adam. Garis keturunannya diteruskan hingga Nabi Nuh beberapa generasi kemudian.
+
 Nabi Idris alaihissalam dikenal sebagai salah satu nabi yang sangat mulia. Pada masa hidupnya, setelah Nabi Adam wafat, umat manusia mulai tersebar di berbagai penjuru dunia dan berbicara dalam 72 bahasa. Kondisi ini menciptakan tantangan baru, termasuk kekeringan yang melanda sebagian besar wilayah.
 
 Suatu ketika, kekeringan semakin parah. Banyak orang yang mulai mengeluh karena kesulitan mendapatkan air. Mereka bahkan berdoa kepada dewa api agar hujan segera turun. Namun, doa mereka tidak dikabulkan. Dalam situasi ini, Nabi Idris mengajak kaumnya untuk berdoa dan memohon kepada Allah. Akhirnya, Allah mengabulkan doa mereka, dan tanah yang semula kering menjadi subur kembali.
@@ -39,6 +41,4 @@ Dalam surat Al-Anbiya, Allah berfirman:
 
 Dengan demikian, kisah Nabi Idris mengajarkan kita tentang ketekunan dalam beribadah, kecerdasan dalam ilmu, serta kerendahan hati dalam memberikan bantuan kepada orang lain tanpa pamrih.
 
-## Nasab (Silsilah)
-Idris bin Yarid bin Mahlail bin Qainan bin Anusy bin Syits bin Adam alaihissalam, keturunan generasi keenam dari Nabi Adam. Garis keturunannya diteruskan hingga Nabi Nuh beberapa generasi kemudian.
 </div>

@@ -9,6 +9,8 @@ order: 6
 
 # Nabi Ibrahim  
 
+Ibrahim bin Azar (Tarih) bin Nahur bin Sarugh bin Ra'u bin Falij bin 'Abir bin Syalih bin Arfakhsyad bin Sam bin Nuh alaihissalam. Beliau dijuluki "Bapak para Nabi" karena dari kedua putranya, Ismail (dari Siti Hajar) dan Ishaq (dari Siti Sarah), lahir garis keturunan yang melahirkan hampir seluruh nabi setelahnya. Nabi Luth adalah keponakan beliau (anak dari saudaranya, Haran).
+
 Nabi Ibrahim dikenal sebagai Bapak para nabi (lihat bagan sebelumnya, meski Nabi Adam telah beranak pinak, namun semua Rasul setelah Nabi Ibrahim merupakan keturunannya). Ketika iblis diusir dari surga, ia berjanji akan menggoda dan menyesatkan seluruh umat manusia. Iblis pun berhasil memenuhi janjinya, membuat umat manusia terbagi menjadi tiga golongan: menyembah patung-patung berhala, menyembah benda langit, dan menyembah Raja Namrud dari Babilonia.
 
 Pada suatu malam, Raja Namrud bermimpi melihat kelahiran seorang bayi laki-laki yang kelak akan menghancurkan kerajaannya. Merasa terancam, Raja Namrud memerintahkan untuk membunuh semua bayi laki-laki yang lahir di Babilonia. Dalam ketakutan, sepasang suami istri bersembunyi di hutan, karena sang suami, Azar, adalah seorang pembuat patung terkenal. Mereka khawatir jika anak mereka laki-laki, Raja Namrud pasti akan membunuhnya.
@@ -79,6 +81,4 @@ Ayat-ayat diatas mengandung visi keluarga Nabi Ibrahim yakni: (1) menanamkan tau
 
 Kisah Nabi Ibrahim ini mengajarkan kita untuk tidak menyembah selain Allah, serta pentingnya mencari kebenaran meskipun harus menghadapi tantangan dan penolakan.
 
-## Nasab (Silsilah)
-Ibrahim bin Azar (Tarih) bin Nahur bin Sarugh bin Ra'u bin Falij bin 'Abir bin Syalih bin Arfakhsyad bin Sam bin Nuh alaihissalam. Beliau dijuluki "Bapak para Nabi" karena dari kedua putranya, Ismail (dari Siti Hajar) dan Ishaq (dari Siti Sarah), lahir garis keturunan yang melahirkan hampir seluruh nabi setelahnya. Nabi Luth adalah keponakan beliau (anak dari saudaranya, Haran).
 </div>

@@ -7,6 +7,8 @@ order: 5
 <div markdown="1">
 # Nabi Saleh
 
+Saleh bin Ubaid bin Asif bin Masih bin Ubaid bin Hadzir bin Tsamud bin 'Abir bin Iram bin Sam bin Nuh alaihissalam. Beliau diutus kepada kaum Tsamud, juga keturunan Sam bin Nuh, satu jalur nasab dengan Nabi Hud.
+
 Kisah Nabi Saleh alaihissalam bermula di kalangan kaum Samud, yang dikenal dengan kehidupan yang makmur dan sejahtera. Mereka ahli dalam pertanian, peternakan, dan memahat batu. Dengan keahlian memahat yang luar biasa, mereka mampu membuat rumah indah dari batu dan bahkan membentuk gunung menjadi gedung-gedung megah. Semua kenikmatan yang mereka nikmati membuat mereka semakin sombong dan lupa akan Allah. Mereka mulai menyembah patung-patung berhala yang mereka buat dengan tangan mereka sendiri, menganggap harta dan kemakmuran sebagai segalanya.
 
 Suatu hari, Allah mengutus Nabi Saleh untuk memperingatkan mereka agar meninggalkan penyembahan terhadap berhala dan kembali menyembah Allah yang Maha Esa. Namun, kaum Samud menolak dakwah Nabi Saleh dan mempertahankan kebiasaan mereka. Mereka meremehkan Nabi Saleh, bahkan mempertanyakan bukti yang bisa menunjukkan bahwa ia benar-benar utusan Allah.
@@ -37,6 +39,4 @@ Setelah peristiwa itu, Nabi Saleh melanjutkan dakwahnya ke Palestina dan terus b
 
 Kisah Nabi Saleh ini mengajarkan kita pentingnya untuk tidak menyembah selain Allah, serta bagaimana kesombongan dan keingkaran terhadap peringatan Allah bisa membawa kehancuran. Semoga kita bisa mengambil hikmah dan pelajaran dari kisah ini.
 
-## Nasab (Silsilah)
-Saleh bin Ubaid bin Asif bin Masih bin Ubaid bin Hadzir bin Tsamud bin 'Abir bin Iram bin Sam bin Nuh alaihissalam. Beliau diutus kepada kaum Tsamud, juga keturunan Sam bin Nuh, satu jalur nasab dengan Nabi Hud.
 </div>

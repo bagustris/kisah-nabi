@@ -6,6 +6,9 @@ order: 8
 ---
 <div markdown="1">
 # Nabi Ismail  
+
+Ismail bin Ibrahim, putra sulung Nabi Ibrahim dari Siti Hajar. Beliau menjadi moyang bangsa Arab 'Adnaniyah, dan dari garis keturunannya (melalui 'Adnan) kelak lahir Nabi Muhammad shallallahu 'alaihi wasallam, puluhan generasi kemudian.
+
 **Mukjizat Air Zamzam**
 
 Nabi Ibrahim dikenal sebagai bapak nabi, seorang pria yang penuh iman dan takwa. Kekuatan iman beliau menurun kepada anak dan cucunya, sehingga Allah mengangkat sebagian dari mereka menjadi utusan-Nya. Semasa hidupnya, Nabi Ibrahim melakukan beberapa hijrah. Pertama, beliau hijrah dari negerinya ke Kanaan, Palestina, kemudian hijrah lagi ke Mesir. Dalam perjalanan ini, Nabi Ibrahim ditemani oleh Nabi Luth dan istrinya, Sarah, yang merupakan wanita yang taat, sabar, dan penyayang.
@@ -38,8 +41,5 @@ Nabi Ibrahim pun merasa tenang dengan jawaban Ismail. Sebelum pelaksanaan perint
 Peristiwa ini menjadi awal mula ibadah haji bagi umat Islam, di mana umat manusia mengenang pengorbanan Nabi Ibrahim dan Nabi Ismail yang sangat ikhlas. Setelah kejadian tersebut, Nabi Ismail semakin tekun dalam beribadah, belajar dengan sungguh-sungguh, dan mengamalkan semua yang diajarkan oleh Nabi Ibrahim. Nabi Ismail kelak diangkat menjadi seorang nabi utusan Allah.
 
 Cerita ini mengajarkan kita tentang keteguhan iman, kesabaran dalam menghadapi ujian, dan pentingnya mengikuti perintah Allah dengan penuh keikhlasan.
-
-## Nasab (Silsilah)
-Ismail bin Ibrahim, putra sulung Nabi Ibrahim dari Siti Hajar. Beliau menjadi moyang bangsa Arab 'Adnaniyah, dan dari garis keturunannya (melalui 'Adnan) kelak lahir Nabi Muhammad shallallahu 'alaihi wasallam, puluhan generasi kemudian.
 
 </div>

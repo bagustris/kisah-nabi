@@ -6,6 +6,8 @@ order: 19
 ---
 # Nabi Ilyas  
 
+Ilyas bin Yasin bin Fanhash bin Al-'Aizar bin Harun bin Imran alaihissalam, keturunan Nabi Harun dari Bani Israil. Nabi Ilyasa' adalah murid sekaligus penerus dakwahnya.
+
 **Mendatangkan Makanan dari Langit**
 
 Setelah masa Nabi Sulaiman Alaihissalam, kaum Bani Israil terpecah menjadi beberapa kelompok. Masing-masing kelompok mengangkat pemimpin sendiri, meskipun Nabi Sulaiman telah menunjuk penerus yang sah. Perpecahan ini membuat mereka semakin jauh dari ajaran Allah. Hingga pada suatu masa, muncul seorang raja bernama Ahab, yang membangun kuil-kuil pemujaan untuk Dewa Baal, salah satu berhala kuno yang disembah kaum Kan’an. Patung Baal menjadi kebanggaan mereka, dan hanya sedikit orang yang masih beriman kepada Allah. 
@@ -27,6 +29,3 @@ Di akhir hayatnya, Nabi Ilyas tidak meninggal dunia. Allah mengangkat beliau ke 
 
 **Pesan Inspiratif dari Kisah Nabi Ilyas**  
 Kisah Nabi Ilyas mengajarkan kita untuk selalu percaya kepada Allah meskipun menghadapi tantangan besar. Perjuangan beliau menyadarkan kita bahwa kebaikan dan keimanan selalu membawa keberkahan.
-
-## Nasab (Silsilah)
-Ilyas bin Yasin bin Fanhash bin Al-'Aizar bin Harun bin Imran alaihissalam, keturunan Nabi Harun dari Bani Israil. Nabi Ilyasa' adalah murid sekaligus penerus dakwahnya.

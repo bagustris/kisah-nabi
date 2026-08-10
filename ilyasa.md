@@ -5,6 +5,9 @@ layout: default
 order: 20
 ---
 # Nabi Ilyasa   
+
+Ilyasa' bin Akhthub, diriwayatkan sebagai keturunan Nabi Yusuf bin Yakub alaihissalam. Beliau adalah murid sekaligus penerus dakwah Nabi Ilyas.
+
 **Penerus Perjuangan Nabi Ilyas**  
 
 Nabi Ilyasa Alaihissalam adalah penerus perjuangan Nabi Ilyas Alaihissalam. Beliau lahir di Yordania, di sebuah keluarga sederhana. Ayahnya, Aktub bin Ajuz, merupakan keturunan dari Nabi Yusuf Alaihissalam. Keluarga mereka mencari nafkah sebagai petani dan penggembala. Namun, Nabi Ilyasa kecil, yang bernama Ilyasa saat itu, menderita sakit parah sejak kecil, sehingga ia hanya bisa terbaring sepanjang waktu.  
@@ -28,7 +31,3 @@ Nabi Ilyasa terus berdakwah hingga usia 90 tahun. Dalam riwayat, kaum Nabi Ilyas
 
 **Pesan Inspiratif dari Kisah Nabi Ilyasa**  
 Kisah Nabi Ilyasa mengajarkan tentang kesabaran, keteguhan iman, dan pentingnya memohon pertolongan kepada Allah dalam menghadapi ujian hidup. Mukjizat-mukjizat yang diberikan Allah kepada Nabi Ilyasa menunjukkan bahwa rahmat Allah tidak terbatas bagi hamba-hamba-Nya yang beriman dan bertakwa.  
-
-## Nasab (Silsilah)
-Ilyasa' bin Akhthub, diriwayatkan sebagai keturunan Nabi Yusuf bin Yakub alaihissalam. Beliau adalah murid sekaligus penerus dakwah Nabi Ilyas.
-

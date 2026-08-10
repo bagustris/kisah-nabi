@@ -6,6 +6,9 @@ order: 14
 ---
 
 # Nabi Musa  
+
+Musa bin Imran bin Qahits bin Lawi bin Yakub bin Ishaq bin Ibrahim alaihissalam, dari suku Lawi, Bani Israil. Nabi Harun adalah saudara kandungnya.
+
 **Manusia yang Berbicara dengan Allah**  
 
 Mesir adalah sebuah negeri yang besar dan makmur, tetapi kekuatan dan kemakmuran tersebut hanya dinikmati oleh Firaun dan para pengikutnya. Firaun adalah seorang raja yang zalim, menyebut dirinya sebagai dewa, dan membuat sistem kasta yang menindas kaum Bani Israil.  
@@ -26,6 +29,3 @@ Peristiwa ini dikenal sebagai Hari Asyura, hari kemenangan bagi kaum Bani Israil
 
 **Hikmah dari Kisah Nabi Musa**  
 Kisah Nabi Musa mengajarkan kita tentang kekuatan iman, kejujuran, dan keberanian menghadapi kezaliman. Mukjizat dan perjuangan Nabi Musa menunjukkan bahwa pertolongan Allah akan selalu datang kepada hamba-Nya yang beriman dan bersabar.  
-
-## Nasab (Silsilah)
-Musa bin Imran bin Qahits bin Lawi bin Yakub bin Ishaq bin Ibrahim alaihissalam, dari suku Lawi, Bani Israil. Nabi Harun adalah saudara kandungnya.

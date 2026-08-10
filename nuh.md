@@ -6,6 +6,9 @@ order: 3
 ---
 <div markdown="1">
 # Nabi Nuh 
+
+Nuh bin Lamik bin Metusyalih bin Idris (Akhnukh) alaihissalam, keturunan Nabi Adam generasi kesepuluh. Nabi Nuh memiliki tiga putra yang selamat dalam bahtera: Sam, Ham, dan Yafits. Dari garis Sam bin Nuh inilah kelak lahir keturunan yang melahirkan Nabi Hud, Nabi Saleh, Nabi Ibrahim, dan Nabi Luth.
+
 Kisah Nabi Nuh alaihissalam dimulai pada masa ketika sebagian besar umat manusia sudah mulai menyimpang dari ajaran Nabi Adam. Meskipun ada beberapa orang yang masih memegang teguh ajaran yang benar, kebanyakan mulai berpaling. Lima orang yang terkenal saleh dan menjadi panutan mulai meninggal dunia, dan dengan kehilangan mereka, kaum tersebut merasakan kesedihan yang mendalam.
 
 Pada saat itulah, iblis memanfaatkan kesempatan untuk menggoda mereka. Iblis menyarankan agar mereka membuat patung untuk mengenang orang-orang saleh tersebut. Seiring berjalannya waktu, patung-patung itu tidak hanya dipandang sebagai kenangan, namun mulai disembah sebagai Tuhan. Mereka yang awalnya setia pada ajaran Nabi Adam mulai tersesat.
@@ -33,6 +36,4 @@ Setelah peristiwa besar itu, Nabi Nuh melepaskan burung-burung dan hewan-hewan y
 
 Dengan begitu, kita bisa melihat betapa besar perjuangan Nabi Nuh dalam menyelamatkan umatnya dari kesesatan, meskipun banyak yang menentangnya. Kisah ini mengajarkan kita tentang kesabaran, keteguhan iman, dan pentingnya mengikuti petunjuk Allah.
 
-## Nasab (Silsilah)
-Nuh bin Lamik bin Metusyalih bin Idris (Akhnukh) alaihissalam, keturunan Nabi Adam generasi kesepuluh. Nabi Nuh memiliki tiga putra yang selamat dalam bahtera: Sam, Ham, dan Yafits. Dari garis Sam bin Nuh inilah kelak lahir keturunan yang melahirkan Nabi Hud, Nabi Saleh, Nabi Ibrahim, dan Nabi Luth.
 </div>

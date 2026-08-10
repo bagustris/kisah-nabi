@@ -6,6 +6,8 @@ order: 11
 ---
 # Nabi Yusuf
 
+Yusuf bin Yakub bin Ishaq bin Ibrahim alaihissalam, putra kesayangan Nabi Yakub dari istrinya, Rahil. Nabi Ilyasa' diriwayatkan berasal dari garis keturunan Yusuf, beberapa generasi setelahnya.
+
 Nabi Yusuf Alaihissalam adalah salah satu nabi yang memiliki kisah penuh hikmah. Saat masih berusia 12 tahun, Nabi Yusuf bermimpi melihat 11 bintang, matahari, dan bulan bersujud kepadanya. Ketika menceritakan mimpi itu kepada ayahnya, Nabi Yakub Alaihissalam, beliau langsung memahami bahwa mimpi tersebut adalah pertanda kenabian Yusuf kelak. Namun, Nabi Yakub meminta Yusuf agar tidak menceritakan mimpinya kepada saudara-saudaranya, karena beliau khawatir hal itu akan menimbulkan kecemburuan.
 
 Kekhawatiran Nabi Yakub terbukti benar. Saudara-saudara Nabi Yusuf merasa iri karena ayah mereka lebih menyayangi Yusuf. Mereka pun merencanakan untuk mencelakainya. Setelah berdiskusi, mereka memutuskan untuk membuang Nabi Yusuf ke dalam sumur. Dengan alasan ingin bermain bersama, mereka meminta izin ayah mereka untuk membawa Yusuf. Awalnya Nabi Yakub ragu, namun akhirnya memberikan izin dengan berat hati.
@@ -25,6 +27,3 @@ Saudara-saudaranya kembali ke rumah dengan perasaan bersalah karena Benyamin ter
 Nabi Yusuf meminta agar mereka membawa bajunya kepada ayah mereka. Ketika baju itu diusapkan ke wajah Nabi Yakub, penglihatannya yang hilang pun kembali. Nabi Yakub dan seluruh keluarganya kemudian pindah ke Mesir, di mana mereka hidup dengan penuh kedamaian. Sesuai dengan mimpi Nabi Yusuf saat kecil, seluruh keluarganya bersujud sebagai tanda hormat kepadanya, menunjukkan kebesaran dan rencana Allah yang indah.
 
 Kisah ini mengajarkan tentang kesabaran, pengampunan, dan kebijaksanaan dalam menghadapi ujian hidup.
-
-## Nasab (Silsilah)
-Yusuf bin Yakub bin Ishaq bin Ibrahim alaihissalam, putra kesayangan Nabi Yakub dari istrinya, Rahil. Nabi Ilyasa' diriwayatkan berasal dari garis keturunan Yusuf, beberapa generasi setelahnya.

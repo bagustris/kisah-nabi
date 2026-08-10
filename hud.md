@@ -7,6 +7,8 @@ order: 4
 <div markdown="1">
 # Nabi Hud  
 
+Hud bin Abdullah bin Rabah bin Al-Khuluj bin Al-'Ash bin Iram bin Aush bin Aram bin Sam bin Nuh alaihissalam. Beliau diutus kepada kaum 'Ad, keturunan Sam bin Nuh, satu jalur nasab dengan Nabi Saleh.
+
 Kisah Nabi Hud alaihissalam bermula di kalangan kaum 'Ad, yang merupakan keturunan dari orang-orang yang selamat setelah banjir besar pada masa Nabi Nuh. Kaum 'Ad menetap di sebuah daerah yang subur dan indah yang dikenal dengan nama Hadramaut. Mereka hidup makmur dengan mengandalkan pertanian dan peternakan, serta memiliki pengetahuan dan keterampilan dalam bertani yang menghasilkan panen yang melimpah. Selain itu, mereka juga dikenal dengan tubuh yang tinggi dan besar, sehingga mampu bekerja lebih baik dari kaum lainnya.
 
 Namun, kemakmuran dan kelebihan yang dimiliki kaum 'Ad membuat mereka terlena. Mereka mulai melupakan Allah dan terlena dengan kenikmatan dunia. Iblis memanfaatkan situasi ini dengan terus berbisik kepada mereka, mendorong mereka untuk berpesta pora. Suatu hari, iblis berhasil membujuk mereka untuk membuat patung-patung indah, dan kaum 'Ad pun mulai memahat patung-patung tersebut dengan keahlian yang mereka miliki.
@@ -32,8 +34,5 @@ Pada akhirnya, hanya Nabi Hud dan para pengikutnya yang beriman yang selamat. Me
 Kisah ini mengajarkan kita tentang pentingnya bersyukur atas nikmat yang diberikan Allah dan selalu mengingat-Nya, serta bagaimana kebanggaan dan kesombongan dapat mengarah pada kehancuran.
 
 Dengan demikian, kisah Nabi Hud memberikan pelajaran berharga tentang keteguhan iman, pentingnya mengikuti ajaran Allah, dan bahaya dari menyimpang dari jalan yang benar.
-
-## Nasab (Silsilah)
-Hud bin Abdullah bin Rabah bin Al-Khuluj bin Al-'Ash bin Iram bin Aush bin Aram bin Sam bin Nuh alaihissalam. Beliau diutus kepada kaum 'Ad, keturunan Sam bin Nuh, satu jalur nasab dengan Nabi Saleh.
 
 </div>

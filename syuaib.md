@@ -6,6 +6,8 @@ order: 13
 ---
 # Nabi Syuaib  
 
+Syuaib bin Mikail, diriwayatkan sebagai keturunan Madyan bin Ibrahim (dari istri Nabi Ibrahim setelah wafatnya Sarah, yaitu Qanthura). Beliau diutus kepada penduduk Madyan.
+
 Kaum Madyan adalah keturunan bangsa Arab yang tinggal di sebuah wilayah subur di perbatasan Syam (Suriah). Sebagian besar penduduknya adalah pedagang dan petani, memanfaatkan kesuburan tanah yang diberikan oleh Allah. Namun, kaum ini memiliki kepercayaan menyimpang, menyembah pohon besar bernama Aikah, pohon yang dianggap suci dan menjadi simbol kepercayaan mereka.  
 
 Kaum Madyan terkenal dengan perbuatan curang, terutama dalam berdagang. Mereka sering membeli hasil panen petani dengan harga yang sangat murah dan menjualnya kembali dengan harga yang sangat tinggi. Selain itu, mereka juga sering mengurangi timbangan ketika menjual barang. Kebiasaan ini membuat orang kaya menjadi semakin kaya, sementara orang miskin terus menderita.  
@@ -20,6 +22,3 @@ Namun, awan hitam itu membawa gumpalan api yang jatuh dan membakar apa saja yang
 
 **Hikmah dari Kisah Nabi Syuaib**  
 Kisah Nabi Syuaib mengajarkan pentingnya kejujuran dalam berdagang dan berinteraksi dengan sesama. Allah tidak menyukai kecurangan, keserakahan, dan penindasan terhadap yang lemah. Sebaliknya, Allah akan melimpahkan rahmat-Nya kepada orang-orang yang beriman, jujur, dan adil. Semoga kita bisa mengambil pelajaran dari kisah ini.
-
-## Nasab (Silsilah)
-Syuaib bin Mikail, diriwayatkan sebagai keturunan Madyan bin Ibrahim (dari istri Nabi Ibrahim setelah wafatnya Sarah, yaitu Qanthura). Beliau diutus kepada penduduk Madyan.

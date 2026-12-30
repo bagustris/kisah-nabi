@@ -42,3 +42,5 @@ Dalam surat Al-Anbiya, Allah berfirman:
 Dengan demikian, kisah Nabi Idris mengajarkan kita tentang ketekunan dalam beribadah, kecerdasan dalam ilmu, serta kerendahan hati dalam memberikan bantuan kepada orang lain tanpa pamrih.
 
 </div>
+
+{% include prev-next.html %}

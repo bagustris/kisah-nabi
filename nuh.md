@@ -26,7 +26,7 @@ Nabi Nuh dan para pengikutnya yang selamat berada di dalam bahtera yang terus te
 Peristiwa banjir besar ini terjadi pada hari ke-10 Muharam, yang kemudian dikenal sebagai hari Asyura. Nabi Nuh berdakwah selama 950 tahun, memperjuangkan ajaran yang benar meskipun menghadapi berbagai tantangan.
 
 Dalam Al-Quran disebutkan bahwa, 
-<p dir="rtl" align="right">
+<p lang="ar" dir="rtl" align="right">
 وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِ فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا فَأَخَذَهُمُ الطُّوفَانُ وَهُمْ ظَالِمُونَ
 </p>
 
@@ -37,3 +37,5 @@ Setelah peristiwa besar itu, Nabi Nuh melepaskan burung-burung dan hewan-hewan y
 Dengan begitu, kita bisa melihat betapa besar perjuangan Nabi Nuh dalam menyelamatkan umatnya dari kesesatan, meskipun banyak yang menentangnya. Kisah ini mengajarkan kita tentang kesabaran, keteguhan iman, dan pentingnya mengikuti petunjuk Allah.
 
 </div>
+
+{% include prev-next.html %}

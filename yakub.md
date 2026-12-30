@@ -26,3 +26,5 @@ Allah benar-benar memenuhi doa Nabi Yakub. Dari keturunannya lahir banyak nabi b
 Di akhir hayatnya, Nabi Yakub tinggal bersama Nabi Yusuf di Mesir. Kisah beliau menjadi inspirasi besar bagi umat manusia tentang kesabaran, kebijaksanaan, dan kasih sayang kepada keluarga.
 
 </div>
+
+{% include prev-next.html %}

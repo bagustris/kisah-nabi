@@ -17,10 +17,10 @@ Nabi Saleh pun meminta kepada Allah untuk memberikan mukjizat agar kaum Samud pe
 
 Al-A'raf Ayat 73:
 <p lang='ar' dir='rtl' align=right>
-وَلَقَدْ أَرْسَلْنَا إِلَىٰ ثَمُودَ أَخَاهُمْ صَالِحًا أَنِ اعْبُدُوا اللَّهَ فَمَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُ ۖ قَدْ جَاءَتْكُم بَيِّنَةٌ مِّن رَّبِّكُمْ ۖ هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً ۖ فَذَرُوهَا تَأْكُلْ فِي أَرْضِ اللَّهِ ۖ وَلَا تَمَسُّوهَا بِسُوءٍ فَيَأْخُذَكُمْ عَذَابٌ أَلِيمٌ
+وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَالِحًا ۗ قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُ ۖ قَدْ جَاءَتْكُم بَيِّنَةٌ مِّن رَّبِّكُمْ ۖ هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً ۖ فَذَرُوهَا تَأْكُلْ فِي أَرْضِ اللَّهِ ۖ وَلَا تَمَسُّوهَا بِسُوءٍ فَيَأْخُذَكُمْ عَذَابٌ أَلِيمٌ
 </p>
 Artinya:
-Dan sesungguhnya Kami telah mengutus kepada (kaum) Tsamud saudara mereka, Saleh. Ia berkata, "Hai kaumku, sembahlah Allah, sekali-kali tidak ada bagimu Tuhan selain Dia. Sesungguhnya telah datang bukti yang nyata kepadamu dari Tuhanmu. Ini (seekor) unta betina dari Allah, sebagai tanda untukmu, maka biarkanlah dia makan di bumi Allah, dan janganlah kamu mengganggunya dengan gangguan apa pun yang akan menyebabkan kamu ditimpa azab yang pedih."
+Dan kepada kaum Tsamud (Kami utus) saudara mereka, Saleh. Ia berkata, "Hai kaumku, sembahlah Allah, sekali-kali tidak ada bagimu Tuhan selain Dia. Sesungguhnya telah datang bukti yang nyata kepadamu dari Tuhanmu. Ini (seekor) unta betina dari Allah, sebagai tanda untukmu, maka biarkanlah dia makan di bumi Allah, dan janganlah kamu mengganggunya dengan gangguan apa pun yang akan menyebabkan kamu ditimpa azab yang pedih."
 
 Kaum pemimpin yang menentang Nabi Saleh semakin khawatir, dan mereka memutuskan untuk membunuh unta tersebut. Dua pemuda dari kaum Samud yang diberi tugas untuk membunuh unta itu berhasil melaksanakan perintah tersebut. Mereka menggunakan panah dan pisau untuk membunuh unta itu. Setelah unta mati, mereka bersorak gembira dan merasa mereka telah menang.
 
@@ -40,3 +40,5 @@ Setelah peristiwa itu, Nabi Saleh melanjutkan dakwahnya ke Palestina dan terus b
 Kisah Nabi Saleh ini mengajarkan kita pentingnya untuk tidak menyembah selain Allah, serta bagaimana kesombongan dan keingkaran terhadap peringatan Allah bisa membawa kehancuran. Semoga kita bisa mengambil hikmah dan pelajaran dari kisah ini.
 
 </div>
+
+{% include prev-next.html %}

@@ -30,4 +30,6 @@ Karena penolakan dari kaumnya semakin keras, Nabi Ilyasa memutuskan untuk hijrah
 Nabi Ilyasa terus berdakwah hingga usia 90 tahun. Dalam riwayat, kaum Nabi Ilyasa yang beriman hidup rukun, tenteram, dan makmur karena selalu berbakti dan bertakwa kepada Allah Subhanahu wa Ta'ala.  
 
 **Pesan Inspiratif dari Kisah Nabi Ilyasa**  
-Kisah Nabi Ilyasa mengajarkan tentang kesabaran, keteguhan iman, dan pentingnya memohon pertolongan kepada Allah dalam menghadapi ujian hidup. Mukjizat-mukjizat yang diberikan Allah kepada Nabi Ilyasa menunjukkan bahwa rahmat Allah tidak terbatas bagi hamba-hamba-Nya yang beriman dan bertakwa.  
+Kisah Nabi Ilyasa mengajarkan tentang kesabaran, keteguhan iman, dan pentingnya memohon pertolongan kepada Allah dalam menghadapi ujian hidup. Mukjizat-mukjizat yang diberikan Allah kepada Nabi Ilyasa menunjukkan bahwa rahmat Allah tidak terbatas bagi hamba-hamba-Nya yang beriman dan bertakwa.
+
+{% include prev-next.html %}

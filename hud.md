@@ -15,7 +15,7 @@ Namun, kemakmuran dan kelebihan yang dimiliki kaum 'Ad membuat mereka terlena. M
 
 Setelah patung-patung itu jadi, iblis kembali menggoda mereka untuk menyembah patung-patung tersebut, menganggapnya sebagai Tuhan mereka. Saat itu, Allah mengutus Nabi Hud untuk memberi peringatan kepada mereka. Nabi Hud mengingatkan kaum 'Ad untuk kembali menyembah Allah dan meninggalkan penyembahan terhadap berhala. Namun, mereka menolak, sombong dan terus berpegang pada ajaran nenek moyang mereka, meskipun Nabi Hud terus menyampaikan dakwahnya.
 
-<p dir="rtl" align="right">
+<p lang="ar" dir="rtl" align="right">
 فَأَمَّا عَادٌ فَاسْتَكْبَرُوا فِي الْأَرْضِ بِغَيْرِ الْحَقِّ وَقَالُوا مَنْ أَشَدُّ مِنَّا قُوَّةً
 </p>
 "Adapun kaum 'Ad, mereka menyombongkan diri di bumi tanpa (mengindahkan) kebenaran dan berkata, 'Siapakah yang lebih kuat dari kami?'" (QS. Fussilat: 15)
@@ -24,7 +24,7 @@ Nabi Hud mengingatkan mereka bahwa azab akan datang jika mereka tidak bertobat d
 
 Tidak lama setelah itu, angin topan yang sangat kuat datang menerjang. Semua yang dilewati angin topan itu hancur, ladang mereka rusak, dan ternak mereka pun tersapu. Kaum 'Ad berlarian mencari tempat berlindung, namun tidak ada tempat yang aman. Angin topan itu terus berlangsung selama beberapa hari, menghancurkan kaum 'Ad yang keras kepala.
 
-<p dir="rtl" align="right">
+<p lang="ar" dir="rtl" align="right">
 وَأَمَّا عَادٌ فَأُهْلِكُوا بِرِيحٍ صَرْصَرٍ عَاتِيَةٍ . سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍ وَثَمَانِيَةَ أَيَّامٍ حُسُومًا فَتَرَى الْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍ
 </p>
 "Adapun kaum 'Ad, mereka telah dibinasakan dengan angin yang sangat dingin lagi kencang. Allah menimpakan angin itu kepada mereka selama tujuh malam dan delapan hari terus-menerus. Maka kamu melihat kaum 'Ad pada waktu itu mati bergelimpangan seperti batang-batang pohon kurma yang telah kosong (lapuk)." (QS. Al-Haqqah: 6-7)
@@ -36,3 +36,5 @@ Kisah ini mengajarkan kita tentang pentingnya bersyukur atas nikmat yang diberik
 Dengan demikian, kisah Nabi Hud memberikan pelajaran berharga tentang keteguhan iman, pentingnya mengikuti ajaran Allah, dan bahaya dari menyimpang dari jalan yang benar.
 
 </div>
+
+{% include prev-next.html %}

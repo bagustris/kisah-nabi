@@ -66,4 +66,4 @@ Keterangan:
 - Cara membaca berdasarkan urutan waktu: dari atas ke bawah, dari kiri ke kanan.
 - Panah menunjukkan keturunan langsung (bapak - anak).
 - Panah putus-putus menunjukkan keturunan tidak langsung (cucu, cicit, dst).
-- Nabi Luth adalah keponakan Nabi Ibrahim (anak dari Nabi Harran, saudara Ibrahim), bukan keturunan langsung; keduanya sama-sama ditarik dari garis Nabi Nuh untuk kemudahan visual.
+- Nabi Luth adalah keponakan Nabi Ibrahim (anak dari Haran, saudara Ibrahim), bukan keturunan langsung; keduanya sama-sama ditarik dari garis Nabi Nuh untuk kemudahan visual.

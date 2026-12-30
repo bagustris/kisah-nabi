@@ -26,3 +26,5 @@ Ternyata, kakek itu adalah jelmaan iblis yang ingin menguji kesabaran Nabi Zulki
 Hingga akhir hayatnya, Nabi Zulkifli tetap memegang teguh sumpahnya, berpuasa di siang hari, dan beribadah di malam hari. Ia menjadi teladan sebagai pemimpin yang sabar, adil, dan selalu menepati janji.
 
 </div>
+
+{% include prev-next.html %}

@@ -20,6 +20,7 @@ plugins:
 
 title: Prophets
 description: Genealogy and description of Prophets in Islam
+lang: id
 
 markdown: kramdown
 kramdown:

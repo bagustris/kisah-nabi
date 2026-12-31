@@ -33,7 +33,6 @@ Namun, Nabi Luth memutuskan untuk menerima tamu-tamunya, meskipun ia khawatir ak
 
 Hud Ayat 78:
 <p lang='ar' dir='rtl' align=right>
-Ayat 78:
 وَجَاءَهُ قَوْمُهُ يُهْرَعُونَ إِلَيْهِ وَمِن قَبْلُ كَانُوا يَعْمَلُونَ السَّيِّئَاتِ ۚ قَالَ يَا قَوْمِ هَٰؤُلَاءِ بَنَاتِي هُنَّ أَطْهَرُ لَكُمْ ۖ فَاتَّقُوا اللَّهَ وَلَا تُخْزُونِ فِي ضَيْفِي ۖ أَلَيْسَ مِنكُمْ رَجُلٌ رَّشِيدٌ
 </p>
 Artinya:
@@ -58,3 +57,5 @@ Referensi:
 [1] Bunch, T. E., LeCompte, M. A., Adedeji, A. V., Wittke, J. H., Burleigh, T. D., Hermes, R. E., Mooney, C., Batchelor, D., Wolbach, W. S., Kathan, J., Kletetschka, G., Patterson, M. C. L., Swindel, E. C., Witwer, T., Howard, G. A., Mitra, S., Moore, C. R., Langworthy, K., Kennett, J. P., … Silvia, P. J. (2021). A Tunguska sized airburst destroyed Tall el-Hammam a Middle Bronze Age city in the Jordan Valley near the Dead Sea. In Scientific Reports (Vol. 11, Issue 1). Nature Publishing Group UK. https://doi.org/10.1038/s41598-021-97778-3
 
 </div>
+
+{% include prev-next.html %}

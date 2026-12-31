@@ -25,9 +25,9 @@ Dia Allah berfirman dalam surat Al-baqarah (2:30):
 
 Allah menciptakan manusia pertama dengan tangan-Nya sendiri. Manusia diciptakan dari segumpal tanah liat. Allah membentuknya dengan sangat sempurna. Setelah tubuh itu selesai dibuat, Allah meniupkan ruh ke dalamnya. Maka manusia pertama pun lahir, dialah Nabi Adam alaihissalam.
 
-Dalam surat Al-hijr (25:38-29) Allah berfirman:  
+Dalam surat Al-Hijr (15:28-29) Allah berfirman:  
 
-<p lang='ar' dir='rtl' align=right size>
+<p lang='ar' dir='rtl' align=right>
 
 وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي خَالِقٌ بَشَرًا مِّن صَلْصَالٍ مِّنْ حَمَإٍ مَّسْنُونٍ ‎﴿٢٨﴾‏ فَإِذَا سَوَّيْتُهُ وَنَفَخْتُ فِيهِ مِن رُّوحِي فَقَعُوا لَهُ سَاجِدِينَ ‎﴿٢٩﴾‏
 
@@ -88,3 +88,5 @@ Dalam surat Al-Baqarah (2:31) disebutkan:
 "Dan Dia mengajarkan kepada Adam nama-nama (benda) semuanya, kemudian mengemukakannya kepada para malaikat, seraya berfirman, 'Sebutkanlah kepada-Ku nama-nama (benda) ini jika kamu memang benar!'" (QS. Al-Baqarah: 31)
 
 </div>
+
+{% include prev-next.html %}

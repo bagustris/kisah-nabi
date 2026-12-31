@@ -1,0 +1,10 @@
+{%- comment -%} Previous and next story, in the same order as the sidebar. {%- endcomment -%}
+{%- assign stories = site.pages | where_exp: "p", "p.order != nil" | sort: "order" -%}
+{%- for story in stories -%}
+  {%- if story.url == page.url -%}{%- assign prev = forloop.index0 | minus: 1 -%}{%- assign next = forloop.index0 | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
+<nav class="story-nav" aria-label="Kisah lainnya">
+<span>{%- if prev >= 0 -%}<a rel="prev" href="{{ stories[prev].url | relative_url }}">← {{ stories[prev].title }}</a>{%- endif -%}</span>
+<a href="{{ '/' | relative_url }}">Silsilah</a>
+<span>{%- if next < stories.size -%}<a rel="next" href="{{ stories[next].url | relative_url }}">{{ stories[next].title }} →</a>{%- endif -%}</span>
+</nav>

@@ -29,3 +29,5 @@ Di akhir hayatnya, Nabi Ilyas tidak meninggal dunia. Allah mengangkat beliau ke 
 
 **Pesan Inspiratif dari Kisah Nabi Ilyas**  
 Kisah Nabi Ilyas mengajarkan kita untuk selalu percaya kepada Allah meskipun menghadapi tantangan besar. Perjuangan beliau menyadarkan kita bahwa kebaikan dan keimanan selalu membawa keberkahan.
+
+{% include prev-next.html %}

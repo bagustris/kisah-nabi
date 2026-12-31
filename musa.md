@@ -28,4 +28,6 @@ Puncaknya, Allah memerintahkan Nabi Musa dan pengikutnya untuk meninggalkan Mesi
 Peristiwa ini dikenal sebagai Hari Asyura, hari kemenangan bagi kaum Bani Israil. Setelah itu, Nabi Musa menerima kitab Taurat di Bukit Sinai, sebuah kitab suci berisi petunjuk dan hukum dari Allah. Nabi Musa dikenal sebagai salah satu nabi ulul azmi, seorang hamba Allah yang mulia dan teguh dalam dakwahnya.  
 
 **Hikmah dari Kisah Nabi Musa**  
-Kisah Nabi Musa mengajarkan kita tentang kekuatan iman, kejujuran, dan keberanian menghadapi kezaliman. Mukjizat dan perjuangan Nabi Musa menunjukkan bahwa pertolongan Allah akan selalu datang kepada hamba-Nya yang beriman dan bersabar.  
+Kisah Nabi Musa mengajarkan kita tentang kekuatan iman, kejujuran, dan keberanian menghadapi kezaliman. Mukjizat dan perjuangan Nabi Musa menunjukkan bahwa pertolongan Allah akan selalu datang kepada hamba-Nya yang beriman dan bersabar.
+
+{% include prev-next.html %}
